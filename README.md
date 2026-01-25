@@ -37,7 +37,7 @@ Custom Notion + SQL inventory system that flags low-stock items and supports sma
 
 ### 📫 How to Reach Me
 
-- ✉️ [eileennievesmelja@gmail.com](mailto:eileennievesmelja@gmail.com)  
+- ✉️ [eileennieves1@gmail.com](mailto:eileennieves1@gmail.com)  
 - 🔗 [LinkedIn](https://linkedin.com/in/eileennieves)  
 ---
 
